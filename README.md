@@ -247,36 +247,6 @@ GROQ_API_KEY=your_groq_api_key
 
 ---
 
-# Screenshots
-
-Add screenshots of your application here.
-
-```
-screenshots/
-│
-├── home.png
-├── chat-interface.png
-└── ai-response.png
-```
-
-Example:
-
-```md
-## Home Page
-
-![Home](screenshots/home.png)
-
-## Chat Interface
-
-![Chat](screenshots/chat-interface.png)
-
-## AI Response
-
-![Response](screenshots/ai-response.png)
-```
-
----
-
 # Future Improvements
 
 * Store chat history
@@ -304,6 +274,3 @@ Through this project, I gained practical experience in:
 
 ---
 
-# License
-
-This project is licensed under the MIT License. Feel free to use and modify it for learning purposes.
