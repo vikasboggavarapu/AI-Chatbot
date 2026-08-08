@@ -1,5 +1,4 @@
 import os
-
 from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,9 +7,7 @@ from pydantic import BaseModel
 
 load_dotenv()
 
-
 app = FastAPI()
-
 
 client = Groq(
     api_key=os.getenv("GROQ_API_KEY")
