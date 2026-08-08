@@ -3,7 +3,6 @@
 An AI-powered chatbot built using React for the frontend and FastAPI for the backend. The application integrates with the Groq API to generate intelligent responses using a Large Language Model (LLM). This project demonstrates how to build a full-stack AI application by connecting a modern web interface with Python backend and an external AI service.
 
 ---
-
 # Features
 
 * 🤖 AI-powered conversational chatbot
@@ -35,12 +34,6 @@ An AI-powered chatbot built using React for the frontend and FastAPI for the bac
 
 * Groq API
 * OpenAI(gpt-oss-120b)
-
-## Development Tools
-
-* Git
-* GitHub
-* Visual Studio Code
 
 ---
 
