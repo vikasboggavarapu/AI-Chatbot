@@ -265,7 +265,7 @@ GROQ_API_KEY=your_groq_api_key
 Through this project, I gained practical experience in:
 
 * Building REST APIs using FastAPI
-* Developing responsive user interfaces with React
+* Developing responsive UI with React
 * Connecting a frontend application to a Python backend
 * Integrating third-party AI services using the Groq API
 * Managing API keys securely using environment variables
